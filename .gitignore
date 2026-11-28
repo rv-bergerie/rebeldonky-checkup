@@ -1,0 +1,25 @@
+# Secrets : ne jamais publier
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+
+# Sauvegardes
+*.bak
+*.bak*
+*.backup
+*.old
+*.orig
+*~
+sauvegardes/
+backups/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+*Zone.Identifier*
